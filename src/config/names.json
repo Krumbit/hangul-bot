@@ -1,0 +1,25 @@
+{
+  "consonants": {
+    "ㅁ": ["mieum", "미음"],
+    "ㅂ": ["bieup", "비읍"],
+    "ㅍ": ["pieup", "피읖"],
+    "ㄴ": ["nieun", "니은"],
+    "ㄷ": ["digeut", "디귿"],
+    "ㅌ": ["tieut", "티읕"],
+    "ㄹ": ["rieul", "리을"],
+    "ㅅ": ["shiot", "시옷"],
+    "ㅈ": ["jieut", "지읒"],
+    "ㅊ": ["chieut", "치읓"],
+    "ㄱ": ["giyeok", "기역"],
+    "ㅋ": ["kieuk", "키읔"],
+    "ㅎ": ["hieung", "히읗"],
+    "ㅇ": ["ieung", "이응"]
+  },
+  "double_consonants": {
+    "ㅃ": ["ssang bieup", "쌍비읍"],
+    "ㄸ": ["ssang digeut", "쌍디귿"],
+    "ㅆ": ["ssang shiot", "쌍시옷"],
+    "ㅉ": ["ssang jieut", "쌍지읒"],
+    "ㄲ": ["ssang giyeok", "쌍기역"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "consonants": true,
+  "vowels": true,
+  "double_consonants": true,
+  "diphthongs": true,
+  "mode": "pronunciation"
+}
